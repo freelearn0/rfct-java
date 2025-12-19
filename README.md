@@ -1,0 +1,7 @@
+# Java 重构指南
+
+> 原文：[`zh.annas-archive.org/md5/82218de9291cfc215132168650b38ffa`](https://zh.annas-archive.org/md5/82218de9291cfc215132168650b38ffa)
+> 
+> 译者：[飞龙](https://github.com/wizardforcel)
+> 
+> 协议：[CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/)
